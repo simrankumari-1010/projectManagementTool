@@ -1,0 +1,5 @@
+.App { text-align: center; font-family: sans-serif; }
+.board { display: flex; justify-content: center; gap: 20px; padding: 20px; }
+.column { width: 300px; border: 2px solid #333; padding: 10px; border-radius: 10px; background: #f4f4f4; }
+.task-card { background: white; padding: 10px; margin: 10px 0; border-radius: 5px; border-left: 5px solid #007bff; }
+.actions button { margin: 2px; font-size: 10px; cursor: pointer; }
